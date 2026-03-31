@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.db
+bot_log.txt
+ppo_binance_bot.zip
+*.zip
+logs/
+models/
+plots/
+trading_bot_state*.json
+checkpoint*.zip
+dashboard_state*.json

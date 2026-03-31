@@ -1,0 +1,10 @@
+python-binance
+pandas
+numpy
+ta
+scikit-learn
+gymnasium
+stable-baselines3
+optuna
+python-dotenv
+schedule
